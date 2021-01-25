@@ -1,3 +1,4 @@
+
 Odyssey Music Extension es una extensión de navegador web para sistemas Chromium, mediante la cual es posible escuchar música a medida que se navega en la web. Este permite conectarse a una base de datos que contiene toda la metadata necesaria para reproducir las canciones buscadas. Para esto, la extensión de chrome utilizará el omnibox para verificar las canciones según el nombre, artista o partes de la letra que posea, para posteriormente producirla. 
 Una vez que la canción es reproducida, se tendrán funciones típicas de un reproductor como botón de pausa, barra de volumen, adelantar canción, siguiente canción, canción anterior y alguna información como la imagen del álbum, nombre, artista y álbum al que pertenece la canción.
 

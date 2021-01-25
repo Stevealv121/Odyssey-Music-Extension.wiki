@@ -37,3 +37,41 @@
 ![](https://github.com/Stevealv121/Odyssey-Music-Extension/blob/master/Distribucion.png)
 
 **Descomposición historias de usuario en tareas**
+
+- El usuario desea abrir la extensión en un navegador chromium
+Crear la extensión chronium
+Crear el pop-up para el reproductor
+
+- El usuario desea buscar canciones en el omnibox
+Personalizar el omnibox para poner los comandos de la extensión
+Conectar el omnibox, y la extensión en general, a la base de datos con las canciones disponibles
+
+- El usuario desea reproducir las canciones
+Crear funciones para reproducir canciones
+Crear botones con los que se pueda iniciar la canción
+
+- El usuario desea detener y reanudar las canciones
+Crear botones y funciones que detengan y reanuden la canción
+
+- El usuario desea bajar el volumen a preferencia
+Crear sliders para modulación del volumen
+
+- El usuario desea adelantar y atrasar la canción
+Crear un slider para adelantar la canción y retrasarla
+Crear timer para sincronizar el tiempo con la duración de la canción
+
+- El usuario desea pasar a la canción anterior o a la canción siguiente
+Crear botones para pasar a la canción anterior o a la anterior
+
+- El usuario desea conocer en tiempo real la información de las canciones que escucha
+Mostrar la información como nombre, artista, álbum y demás de la canción reproducida
+
+- El usuario desea obtener la lista de canciones
+Crear la base de datos SQL
+Agregar datos a la base de datos
+Conectar a los puertos del servidor
+Crear los endpoints para mostrar las canciones de la base de datos
+
+- El usuario desea obtener la lista de usuarios del servidor
+Agregar datos de usuarios a la base de datos
+Crear los endpoints para mostrar la lista de usuarios presentes en la base de datos
